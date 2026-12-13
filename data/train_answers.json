@@ -23,8 +23,8 @@
 {"id": "train-22", "expected": [["https://elibrary.wku.ac.kr/", "https://elibrary.wku.ac.kr", "elibrary.wku.ac.kr", "elibrary.wku.ac.kr/"]], "sources": ["wku-services"], "abstain": false, "fact_sources": ["wku-services"]},
 {"id": "train-23", "expected": [["지덕겸수", "知德兼修", "지덕겸수(知德兼修)", "知德兼修(지덕겸수)"]], "sources": ["wku-values"], "abstain": false, "fact_sources": ["wku-values"]},
 {"id": "train-24", "expected": [["1971", "1971년"]], "sources": ["wku-history"], "abstain": false, "fact_sources": ["wku-history"]},
-{"id": "train-25", "expected": [["황금색", "금색"], ["https://elibrary.wku.ac.kr/", "https://elibrary.wku.ac.kr", "elibrary.wku.ac.kr", "elibrary.wku.ac.kr/"]], "sources": ["wku-symbols", "wku-services"], "abstain": false, "fact_sources": ["wku-symbols", "wku-services"]},
-{"id": "train-26", "expected": [["1946", "1946년"], ["봉황"]], "sources": ["wku-history", "wku-symbols"], "abstain": false, "fact_sources": ["wku-history", "wku-symbols"]},
+{"id": "train-25", "expected": [["학술탐구"], ["덕성함양"], ["사회봉사"], ["https://www.wku.ac.kr/", "https://www.wku.ac.kr", "www.wku.ac.kr"]], "sources": ["wku-values", "wku-services"], "abstain": false, "fact_sources": ["wku-values", "wku-values", "wku-values", "wku-services"]},
+{"id": "train-26", "expected": [["1967", "1967년"], ["https://lxp.wku.ac.kr/", "https://lxp.wku.ac.kr", "lxp.wku.ac.kr"]], "sources": ["wku-history", "wku-services"], "abstain": false, "fact_sources": ["wku-history", "wku-services"]},
 {"id": "train-27", "expected": [["54538"], ["063-850-5114", "0638505114", "(063)850-5114", "063)850-5114", "063.850.5114"], ["https://www.wku.ac.kr/", "https://www.wku.ac.kr", "www.wku.ac.kr", "www.wku.ac.kr/"]], "sources": ["wku-location", "wku-services"], "abstain": false, "fact_sources": ["wku-location", "wku-location", "wku-services"]},
 {"id": "train-28", "expected": [["1953", "1953년"], ["익산대로 460"], ["https://intra.wku.ac.kr/", "https://intra.wku.ac.kr", "intra.wku.ac.kr", "intra.wku.ac.kr/"]], "sources": ["wku-history", "wku-location", "wku-services"], "abstain": false, "fact_sources": ["wku-history", "wku-location", "wku-services"]},
 {"id": "train-29", "expected": [["익산시", "익산"], ["원불교"]], "sources": ["wku-location", "wku-values"], "abstain": false, "fact_sources": ["wku-location", "wku-values"]},
@@ -38,5 +38,9 @@
 {"id": "train-37", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-38", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-39", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
-{"id": "train-40", "expected": [], "sources": [], "abstain": true, "fact_sources": []}
+{"id": "train-40", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-41", "expected": [["유일학림"], ["은행나무"]], "sources": ["wku-history", "wku-symbols"], "abstain": false, "fact_sources": ["wku-history", "wku-symbols"]},
+{"id": "train-42", "expected": [["익산시", "익산"], ["봉황"]], "sources": ["wku-location", "wku-symbols"], "abstain": false, "fact_sources": ["wku-location", "wku-symbols"]},
+{"id": "train-43", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
+{"id": "train-44", "expected": [], "sources": [], "abstain": true, "fact_sources": []}
 ]
