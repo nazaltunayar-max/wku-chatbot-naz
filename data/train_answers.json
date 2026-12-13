@@ -38,9 +38,5 @@
 {"id": "train-37", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-38", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
 {"id": "train-39", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
-{"id": "train-40", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
-{"id": "train-41", "expected": [["유일학림"], ["은행나무"]], "sources": ["wku-history", "wku-symbols"], "abstain": false, "fact_sources": ["wku-history", "wku-symbols"]},
-{"id": "train-42", "expected": [["익산시", "익산"], ["봉황"]], "sources": ["wku-location", "wku-symbols"], "abstain": false, "fact_sources": ["wku-location", "wku-symbols"]},
-{"id": "train-43", "expected": [], "sources": [], "abstain": true, "fact_sources": []},
-{"id": "train-44", "expected": [], "sources": [], "abstain": true, "fact_sources": []}
+{"id": "train-40", "expected": [], "sources": [], "abstain": true, "fact_sources": []}
 ]

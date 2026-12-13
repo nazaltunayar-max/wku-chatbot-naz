@@ -38,9 +38,5 @@
 {"id": "train-37", "category": "unknown", "question": "유일학림을 세운 사람의 이름만 알려 주세요."},
 {"id": "train-38", "category": "unknown", "question": "원광대학교 캠퍼스 면적은 몇 제곱미터인가요?"},
 {"id": "train-39", "category": "unknown", "question": "원광대학교에는 단과대학이 몇 개 있나요?"},
-{"id": "train-40", "category": "unknown", "question": "원광대학교 웹정보서비스 정기 점검 시간을 알려 주세요."},
-{"id": "train-41", "category": "composite", "question": "원광대학교의 역사에서 첫 교육기관으로 기록된 명칭과 상징하는 나무는 무엇인가요?"},
-{"id": "train-42", "category": "composite", "question": "원광대학교가 있는 도시와 학교를 상징하는 새를 알려 주세요."},
-{"id": "train-43", "category": "unknown", "question": "원광대학교 중앙도서관이 처음 문을 연 연도는 언제인가요?"},
-{"id": "train-44", "category": "unknown", "question": "원광대학교 교목을 처음 지정한 연도는 언제인가요?"}
+{"id": "train-40", "category": "unknown", "question": "원광대학교 웹정보서비스 정기 점검 시간을 알려 주세요."}
 ]
